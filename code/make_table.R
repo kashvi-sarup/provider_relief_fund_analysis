@@ -2,8 +2,6 @@
 
 library(dplyr)
 
-#Make table of top 10 recipients
-
 top_recipients <- prf_data |>
   mutate(
     Total_Payment = X1st.Round.Payment + X2nd.Round.Payment

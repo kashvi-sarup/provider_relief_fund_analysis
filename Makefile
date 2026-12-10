@@ -7,3 +7,9 @@ report:
 
 install:
 	Rscript -e "renv::restore(prompt = FALSE)"
+
+.PHONY: docker-report
+
+docker-report:
+	mkdir -p report
+	docker run --rm -v "$$(pwd)/report:/project/report" kashvisarup/provider-relief-report:latest
